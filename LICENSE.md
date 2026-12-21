@@ -10,7 +10,7 @@ Die Wortlisten sind **nicht** Open Source.
 
 | Dateien | Lizenz |
 | :-- | :-- |
-| Rechtschreibdateien im Ordner `spell_check/` und alle daraus erstellten Downloads | Eigene Lizenzbedingungen, siehe [`spell_check/LICENSE.de.md`](spell_check/LICENSE.de.md) |
+| Rechtschreibdateien im Ordner `spell_check/` und alle daraus erstellten Downloads | Eigene Lizenzbedingungen, siehe [`spell_check/LICENSE.de.txt`](spell_check/LICENSE.de.txt) |
 | Alle anderen Dateien | MIT-Lizenz, siehe [`LICENSES/MIT.txt`](LICENSES/MIT.txt) |
 
 Die MIT-Lizenz gilt nicht für die Rechtschreibdateien, auch nicht für Kopien, die beim Bau der Website entstehen.
@@ -23,7 +23,7 @@ The word lists are **not** open source.
 
 | Files | License |
 | :-- | :-- |
-| Spell check files in the `spell_check/` folder and all downloads made from them | Own license terms. The binding German version is [`spell_check/LICENSE.de.md`](spell_check/LICENSE.de.md). An English translation for convenience is [`spell_check/LICENSE.en.md`](spell_check/LICENSE.en.md) |
+| Spell check files in the `spell_check/` folder and all downloads made from them | Own license terms. The binding German version is [`spell_check/LICENSE.de.txt`](spell_check/LICENSE.de.txt). An English translation for convenience is [`spell_check/LICENSE.en.txt`](spell_check/LICENSE.en.txt) |
 | All other files | MIT License, see [`LICENSES/MIT.txt`](LICENSES/MIT.txt) |
 
 The MIT License does not apply to the spell check files, also not to the copies that are made when the website is built.
