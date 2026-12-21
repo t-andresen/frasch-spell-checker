@@ -20,3 +20,9 @@ Current gaps:
 Created with the kind permission of the North Frisian Dictionary Unit (Nordfriesische Wörterbuchstelle) at Kiel University (Christian-Albrechts-Universität zu Kiel), based on the language data from the 1st edition (1988) of the Frasch Uurdebök. A retro-digitized edition of the 2nd edition (2002) of the dictionary is available in the NordDok collection on the MACAU publication server of Kiel University Library: https://doi.org/10.38071/2025-01302-7.
 
 Mit freundlicher Genehmigung der Nordfriesischen Wörterbuchstelle der Christian-Albrechts-Universität zu Kiel auf Grundlage der Sprachdaten aus der 1. Auflage (1988) des Frasch Uurdebök erstellt. Eine retrodigitalisierte Ausgabe der 2. Auflage (2002) des Wörterbuchs ist in der Sammlung NordDok auf dem Publikationsserver MACAU der Universitätsbibliothek Kiel verfügbar: https://doi.org/10.38071/2025-01302-7.
+
+## License / Lizenz
+
+The spell check files in `spell_check/` may be used free of charge, also for texts that are used commercially. Without permission, they may not be passed on or published elsewhere, changed or unchanged. All other files in this repository, for example the website, are under the MIT License. See [LICENSE.md](LICENSE.md). The binding terms for the spell check files are in German in [spell_check/LICENSE.de.md](spell_check/LICENSE.de.md), with an [English translation](spell_check/LICENSE.en.md).
+
+Die Rechtschreibdateien in `spell_check/` dürfen kostenlos genutzt werden, auch für Texte, die gewerblich verwendet werden. Ohne Zustimmung dürfen sie weder unverändert noch verändert weitergegeben oder anderswo veröffentlicht werden. Alle anderen Dateien in diesem Repository, zum Beispiel die Website, stehen unter der MIT-Lizenz. Siehe [LICENSE.md](LICENSE.md). Die verbindlichen Bedingungen für die Rechtschreibdateien stehen in [spell_check/LICENSE.de.md](spell_check/LICENSE.de.md).
