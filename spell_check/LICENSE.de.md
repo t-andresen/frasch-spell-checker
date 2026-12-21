@@ -38,9 +38,9 @@ Anfragen richten Sie bitte an [Projekt-E-Mail-Adresse]. Der Rechteinhaber holt d
 
 Die Nutzungsbedingungen von GitHub erlauben es, dieses Repository innerhalb von GitHub anzusehen und abzuspalten („Fork“). Eine Weitergabe außerhalb von GitHub ist dadurch nicht erlaubt.
 
-## 6. Haftung
+## 6. Keine Gewähr
 
-Die Dateien werden unentgeltlich und ohne Gewähr überlassen. Es wird nicht zugesichert, dass sie fehlerfrei sind oder alle Fehler in einem Text finden. Der Rechteinhaber haftet nur bei Vorsatz und grober Fahrlässigkeit. Eine zwingende gesetzliche Haftung bleibt unberührt.
+Die Dateien werden unentgeltlich und ohne Gewähr überlassen. Es wird nicht zugesichert, dass sie fehlerfrei sind oder alle Fehler in einem Text finden.
 
 ## 7. Anwendbares Recht
 

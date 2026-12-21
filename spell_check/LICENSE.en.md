@@ -38,9 +38,9 @@ Please send requests to [project email address]. The rights holder obtains the p
 
 GitHub's terms of service allow viewing and forking this repository within GitHub. This does not allow passing the files on outside GitHub.
 
-## 6. Liability
+## 6. No warranty
 
-The files are provided free of charge and without warranty. There is no promise that they are free of errors or that they find every mistake in a text. The rights holder is liable only for intent and gross negligence. Liability that the law makes mandatory is not affected.
+The files are provided free of charge and without warranty. There is no promise that they are free of errors or that they find every mistake in a text.
 
 ## 7. Applicable law
 
