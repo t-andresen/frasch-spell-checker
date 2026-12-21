@@ -1,6 +1,6 @@
 # License terms for the spell check files
 
-© 2026 [name of the rights holder]
+© 2026 Thore Andresen
 
 This is a translation for convenience only. The German version in `LICENSE.de.md` is the only binding one.
 

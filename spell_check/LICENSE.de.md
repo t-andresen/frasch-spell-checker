@@ -1,6 +1,6 @@
 # Lizenzbedingungen für die Rechtschreibdateien
 
-© 2026 [Name des Rechteinhabers]
+© 2026 Thore Andresen
 
 Verbindlich ist allein diese deutsche Fassung. Die englische Fassung in `LICENSE.en.md` dient nur dem Verständnis.
 
