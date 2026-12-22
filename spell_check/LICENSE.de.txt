@@ -12,53 +12,54 @@ dient nur dem Verständnis.
 Diese Bedingungen gelten für die Rechtschreibdateien für Mooring
 (Nordfriesisch): die Erweiterung für LibreOffice, die Wörterbuchdatei
 für Microsoft Word und die Hunspell-Dateien (die „Dateien“). Sie gelten
-für jede Version, ganz gleich, woher Sie die Dateien haben.
+für jede Version, ganz gleich, woher die Dateien stammen.
 
 2. Grundlage
 ------------
 
 Mit freundlicher Genehmigung der Nordfriesischen Wörterbuchstelle der
 Christian-Albrechts-Universität zu Kiel auf Grundlage der Sprachdaten
-aus der 1. Auflage (1988) des Frasch Uurdebök erstellt. Die Rechte der
-Nordfriesischen Wörterbuchstelle bleiben unberührt.
+aus der 1. Auflage (1988) des Frasch Uurdebök erstellt. Eine
+retrodigitalisierte Ausgabe der 2. Auflage (2002) des Wörterbuchs ist in
+der Sammlung NordDok auf dem Publikationsserver MACAU der
+Universitätsbibliothek Kiel verfügbar: https://doi.org/10.38071/2025-01302-7.
+Die Rechte der Nordfriesischen Wörterbuchstelle bleiben unberührt.
 
 3. Was erlaubt ist
 ------------------
 
-Sie dürfen die Dateien kostenlos herunterladen, installieren und nutzen,
+Die Dateien dürfen kostenlos heruntergeladen, installiert und genutzt werden,
 privat, beruflich und gewerblich. Das gilt auch für Texte, die verkauft,
-veröffentlicht oder sonst gewerblich verwendet werden. An Ihren Texten
+veröffentlicht oder sonst gewerblich verwendet werden. An solchen Texten
 erwirbt der Rechteinhaber keine Rechte. Ein Hinweis auf diese
-Rechtschreibprüfung in Ihren Texten ist nicht nötig.
+Rechtschreibprüfung in diesen Texten ist nicht nötig.
 
-Sie dürfen die Dateien außerdem
+Die Dateien dürfen außerdem
 
-- auf allen eigenen Geräten installieren,
-- in Ihrem Unternehmen, Ihrer Schule, Behörde oder anderen Einrichtung
-  auf deren Geräten installieren und dafür intern bereitstellen, zum
-  Beispiel über ein internes Netzlaufwerk, solange nur Mitarbeitende und
-  Angehörige der Einrichtung Zugriff haben,
-- um eigene Wörter ergänzen, zum Beispiel mit „Zum Wörterbuch
-  hinzufügen“ in Ihrem Textprogramm.
+- auf allen eigenen Geräten installiert werden,
+- in einem Unternehmen, einer Schule, Behörde oder anderen Einrichtung
+  auf deren Geräten installiert und dafür intern bereitgestellt werden,
+  solange nur Mitarbeitende und Angehörige der Einrichtung Zugriff haben,
+- um eigene Wörter ergänzt werden, zum Beispiel mit „Zum Wörterbuch
+  hinzufügen“ in einem Textprogramm.
 
 4. Was nicht erlaubt ist
 ------------------------
 
 Ohne vorherige Zustimmung des Rechteinhabers und der Nordfriesischen
 Wörterbuchstelle der Christian-Albrechts-Universität zu Kiel in Textform
-(eine E-Mail genügt) dürfen Sie die Dateien weder ganz noch in Teilen,
+(eine E-Mail genügt) dürfen die Dateien weder ganz noch in Teilen,
 weder unverändert noch verändert,
 
-- an andere weitergeben, außer innerhalb einer Einrichtung nach Nr. 3,
-- veröffentlichen oder zum Herunterladen anbieten,
-- in andere Software, Wörterbücher oder Datensammlungen aufnehmen.
+- an andere weitergegeben werden, außer innerhalb einer Einrichtung nach
+  Nr. 3,
+- veröffentlicht oder zum Herunterladen angeboten werden,
+- in andere Software, Wörterbücher oder Datensammlungen aufgenommen werden.
 
 Bitte verlinken Sie stattdessen auf
 https://t-andresen.github.io/frasch-spell-checker/
 
-Anfragen richten Sie bitte an [Projekt-E-Mail-Adresse]. Der
-Rechteinhaber holt die Zustimmung der Nordfriesischen Wörterbuchstelle
-ein.
+Anfragen richten Sie bitte an [Projekt-E-Mail-Adresse].
 
 5. GitHub
 ---------

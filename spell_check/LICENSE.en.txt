@@ -12,7 +12,7 @@ only binding one.
 These terms apply to the spell check files for Mooring (North Frisian):
 the extension for LibreOffice, the dictionary file for Microsoft Word
 and the Hunspell files ("the files"). They apply to every version,
-wherever you got the files.
+wherever the files come from.
 
 2. Basis
 --------
@@ -20,45 +20,47 @@ wherever you got the files.
 Created with the kind permission of the North Frisian Dictionary Unit
 (Nordfriesische Wörterbuchstelle) at Kiel University
 (Christian-Albrechts-Universität zu Kiel), based on the language data
-from the 1st edition (1988) of the Frasch Uurdebök. The rights of the
-North Frisian Dictionary Unit are not affected.
+from the 1st edition (1988) of the Frasch Uurdebök. A retro-digitized
+edition of the 2nd edition (2002) of the dictionary is available in the
+NordDok collection on the MACAU publication server of Kiel University
+Library: https://doi.org/10.38071/2025-01302-7. The rights of the North
+Frisian Dictionary Unit are not affected.
 
-3. What you may do
+3. What is allowed
 ------------------
 
-You may download, install and use the files free of charge, for private,
-professional and commercial use. This includes texts that are sold,
-published or used in a business in any other way. The rights holder gets
-no rights to your texts. Your texts do not need to mention this spell
-checker.
+The files may be downloaded, installed and used free of charge, for
+private, professional and commercial purposes. This also applies to
+texts that are sold, published or used commercially in any other way.
+The rights holder gets no rights to such texts. These texts do not need
+to mention this spell checker.
 
-You may also
+The files may also
 
-- install the files on all your own devices,
-- install the files on the devices of your company, school, public
-  authority or other organisation, and provide them internally for this,
-  for example on an internal network drive, as long as only staff and
-  members of the organisation have access,
-- add your own words, for example with "Add to Dictionary" in your
-  writing program.
+- be installed on all of one's own devices,
+- be installed on the devices of a company, school, public authority or
+  other organisation, and be provided internally for this purpose, as
+  long as only staff and members of the organisation have access,
+- be extended with one's own words, for example with "Add to Dictionary"
+  in a word processor.
 
-4. What you may not do
+4. What is not allowed
 ----------------------
 
 Without prior permission in text form (an email is enough) from the
 rights holder and from the North Frisian Dictionary Unit at Kiel
-University, you may not, in whole or in part, changed or unchanged,
+University, the files may not, in whole or in part, changed or
+unchanged,
 
-- pass the files on to others, except within an organisation as
-  described in section 3,
-- publish them or offer them for download,
-- include them in other software, dictionaries or data collections.
+- be passed on to others, except within an organisation as described in
+  section 3,
+- be published or offered for download,
+- be included in other software, dictionaries or data collections.
 
 Please link to https://t-andresen.github.io/frasch-spell-checker/
 instead.
 
-Please send requests to [project email address]. The rights holder
-obtains the permission of the North Frisian Dictionary Unit.
+Please send requests to [project email address].
 
 5. GitHub
 ---------
