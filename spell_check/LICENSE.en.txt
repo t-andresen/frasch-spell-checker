@@ -29,10 +29,10 @@ Frisian Dictionary Unit are not affected.
 ------------------
 
 The files may be downloaded, installed and used free of charge, for
-private, professional and commercial purposes. This also applies to
-texts that are sold, published or used commercially in any other way.
-The rights holder gets no rights to such texts. These texts do not need
-to mention this spell checker.
+private, professional and commercial purposes. The spell checker may
+also be used for texts that are sold, published or used commercially in
+any other way. The rights holder of the spell checker gets no rights to
+such texts. These texts do not need to mention this spell checker.
 
 The files may also
 

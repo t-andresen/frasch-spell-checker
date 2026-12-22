@@ -29,10 +29,11 @@ Die Rechte der Nordfriesischen Wörterbuchstelle bleiben unberührt.
 ------------------
 
 Die Dateien dürfen kostenlos heruntergeladen, installiert und genutzt werden,
-privat, beruflich und gewerblich. Das gilt auch für Texte, die verkauft,
-veröffentlicht oder sonst gewerblich verwendet werden. An solchen Texten
-erwirbt der Rechteinhaber keine Rechte. Ein Hinweis auf diese
-Rechtschreibprüfung in diesen Texten ist nicht nötig.
+privat, beruflich und gewerblich. Die Rechtschreibprüfung darf auch genutzt
+werden für Texte, die verkauft, veröffentlicht oder sonst gewerblich verwendet
+werden. An solchen Texten erwirbt der Rechteinhaber der Rechtschreibprüfung
+keine Rechte. Ein Hinweis auf diese Rechtschreibprüfung in diesen Texten ist
+nicht nötig.
 
 Die Dateien dürfen außerdem
 
