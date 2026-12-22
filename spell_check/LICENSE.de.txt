@@ -76,7 +76,7 @@ und so ein wesentlicher Teil der Dateien zusammenkommt.
 Nutzungen, die das Gesetz erlaubt und die sich nicht durch einen Vertrag
 ausschließen lassen, bleiben unberührt.
 
-Bitte verlinken Sie, statt die Dateien weiterzugeben, auf
+Anstatt die Dateien weiterzugeben, verlinken Sie bitte auf
 https://t-andresen.github.io/frasch-spell-checker/
 
 Anfragen richten Sie bitte an [Projekt-E-Mail-Adresse].
