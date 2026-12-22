@@ -1,4 +1,4 @@
-Lizenzbedingungen für die Rechtschreibdateien für Mooring (Nordfriesisch)
+Lizenzbedingungen für die Rechtschreibprüfung für Mooring (Nordfriesisch)
 =========================================================================
 
 © 2026 Thore Andresen
@@ -9,10 +9,10 @@ dient nur dem Verständnis.
 1. Geltungsbereich
 ------------------
 
-Diese Bedingungen gelten für die Rechtschreibdateien für Mooring
-(Nordfriesisch): die Erweiterung für LibreOffice, die Wörterbuchdatei
-für Microsoft Word und die Hunspell-Dateien (die „Dateien“). Sie gelten
-für jede Version, ganz gleich, woher die Dateien stammen.
+Diese Bedingungen gelten für die Rechtschreibprüfung für Mooring
+(Nordfriesisch) und alle zugehörigen Dateien (die „Dateien“). Sie gelten
+für jede Version und jedes Dateiformat, ganz gleich, woher die Dateien
+stammen.
 
 2. Grundlage
 ------------
@@ -61,22 +61,14 @@ https://t-andresen.github.io/frasch-spell-checker/
 
 Anfragen richten Sie bitte an [Projekt-E-Mail-Adresse].
 
-5. GitHub
----------
-
-Soweit die Dateien auf GitHub öffentlich zugänglich sind, erlauben die
-Nutzungsbedingungen von GitHub, sie dort anzusehen und innerhalb von
-GitHub abzuspalten („Fork“). Eine Weitergabe außerhalb von GitHub ist
-dadurch nicht erlaubt.
-
-6. Keine Gewähr
+5. Keine Gewähr
 ---------------
 
 Die Dateien werden unentgeltlich und ohne Gewähr überlassen. Es wird
 nicht zugesichert, dass sie fehlerfrei sind oder alle Fehler in einem
 Text finden.
 
-7. Anwendbares Recht
+6. Anwendbares Recht
 --------------------
 
 Es gilt deutsches Recht.

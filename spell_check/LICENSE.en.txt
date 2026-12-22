@@ -1,5 +1,5 @@
-License terms for the spell check files for Mooring (North Frisian)
-===================================================================
+License terms for the spell checker for Mooring (North Frisian)
+===============================================================
 
 © 2026 Thore Andresen
 
@@ -9,10 +9,9 @@ only binding one.
 1. Scope
 --------
 
-These terms apply to the spell check files for Mooring (North Frisian):
-the extension for LibreOffice, the dictionary file for Microsoft Word
-and the Hunspell files ("the files"). They apply to every version,
-wherever the files come from.
+These terms apply to the spell checker for Mooring (North Frisian) and
+all files that belong to it ("the files"). They apply to every version
+and every file format, wherever the files come from.
 
 2. Basis
 --------
@@ -62,21 +61,14 @@ instead.
 
 Please send requests to [project email address].
 
-5. GitHub
----------
-
-Where the files are publicly available on GitHub, GitHub's terms of
-service allow viewing them there and forking them within GitHub. This
-does not allow passing the files on outside GitHub.
-
-6. No warranty
+5. No warranty
 --------------
 
 The files are provided free of charge and without warranty. There is no
 promise that they are free of errors or that they find every mistake in
 a text.
 
-7. Applicable law
+6. Applicable law
 -----------------
 
 German law applies.

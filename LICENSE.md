@@ -15,6 +15,8 @@ Die Wortlisten sind **nicht** Open Source.
 
 Die MIT-Lizenz gilt nicht für die Rechtschreibdateien, auch nicht für Kopien, die beim Bau der Website entstehen.
 
+Die Nutzungsbedingungen von GitHub erlauben es, die Rechtschreibdateien auf GitHub anzusehen und dieses Repository innerhalb von GitHub abzuspalten („Fork“). Eine Weitergabe außerhalb von GitHub ist dadurch nicht erlaubt.
+
 ## English
 
 This repository holds files under two different licenses.
@@ -27,3 +29,5 @@ The word lists are **not** open source.
 | All other files | MIT License, see [`LICENSES/MIT.txt`](LICENSES/MIT.txt) |
 
 The MIT License does not apply to the spell check files, also not to the copies that are made when the website is built.
+
+GitHub's terms of service allow viewing the spell check files on GitHub and forking this repository within GitHub. This does not allow passing the files on outside GitHub.
