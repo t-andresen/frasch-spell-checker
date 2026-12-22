@@ -11,7 +11,12 @@ only binding one.
 
 These terms apply to the spell checker for Mooring (North Frisian) and
 all files that belong to it ("the files"). They apply to every version
-and every file format, wherever the files come from.
+and every file format, wherever the files come from. Word lists that
+were extracted from the files or converted into another format also
+count as "the files".
+
+The rights holder of the spell checker is Thore Andresen ("the rights
+holder").
 
 2. Basis
 --------
@@ -22,8 +27,9 @@ Created with the kind permission of the North Frisian Dictionary Unit
 from the 1st edition (1988) of the Frasch Uurdebök. A retro-digitized
 edition of the 2nd edition (2002) of the dictionary is available in the
 NordDok collection on the MACAU publication server of Kiel University
-Library: https://doi.org/10.38071/2025-01302-7. The rights of the North
-Frisian Dictionary Unit are not affected.
+Library: https://doi.org/10.38071/2025-01302-7. The rights in the
+language data of the dictionary, in particular those of the North
+Frisian Dictionary Unit, are not affected.
 
 3. What is allowed
 ------------------
@@ -37,38 +43,59 @@ such texts. These texts do not need to mention this spell checker.
 The files may also
 
 - be installed on all of one's own devices,
-- be installed on the devices of a company, school, public authority or
-  other organisation, and be provided internally for this purpose, as
-  long as only staff and members of the organisation have access,
+- be installed on the devices of a company, school, university, public
+  authority or other organisation, and be provided internally for this
+  purpose, as long as only staff, pupils and students of the
+  organisation have access. Members of a club or association do not
+  count as such,
 - be extended with one's own words, for example with "Add to Dictionary"
-  in a word processor.
+  in a word processor,
+- be converted into another format for one's own spell checking.
 
 4. What is not allowed
 ----------------------
 
 Without prior permission in text form (an email is enough) from the
 rights holder and from the North Frisian Dictionary Unit at Kiel
-University, the files may not, in whole or in part, changed or
-unchanged,
+University, it is not allowed to do any of the following with the files
+or substantial parts of them, changed or unchanged:
 
-- be passed on to others, except within an organisation as described in
+- pass them on to others, except within an organisation as described in
   section 3,
-- be published or offered for download,
-- be included in other software, dictionaries or data collections.
+- publish them or offer them for download,
+- include them in other software, dictionaries or data collections,
+- use them for an online service for others, except within an
+  organisation as described in section 3,
+- use them to train AI systems. Text and data mining for this purpose is
+  reserved under section 44b(3) of the German Copyright Act (UrhG).
 
-Please link to https://t-andresen.github.io/frasch-spell-checker/
-instead.
+Insubstantial parts, for example single words, may be used. This does
+not apply if it is done repeatedly and systematically, so that a
+substantial part of the files is put together.
+
+Uses that the law allows and that cannot be excluded by contract are not
+affected.
+
+Instead of passing the files on, please link to
+https://t-andresen.github.io/frasch-spell-checker/
 
 Please send requests to [project email address].
 
-5. No warranty
+5. If the terms are broken
+--------------------------
+
+Anyone who breaks section 4 automatically loses the right to use the
+files. All copies must then be deleted. The rights holder can grant the
+right again in text form.
+
+6. No warranty
 --------------
 
 The files are provided free of charge and without warranty. There is no
 promise that they are free of errors or that they find every mistake in
 a text.
 
-6. Applicable law
+7. Applicable law
 -----------------
 
 German law applies.

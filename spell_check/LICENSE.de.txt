@@ -12,7 +12,11 @@ dient nur dem Verständnis.
 Diese Bedingungen gelten für die Rechtschreibprüfung für Mooring
 (Nordfriesisch) und alle zugehörigen Dateien (die „Dateien“). Sie gelten
 für jede Version und jedes Dateiformat, ganz gleich, woher die Dateien
-stammen.
+stammen. Als „Dateien“ gelten auch Wortlisten, die daraus gewonnen oder
+in ein anderes Format umgewandelt wurden.
+
+Rechteinhaber der Rechtschreibprüfung ist Thore Andresen (der
+„Rechteinhaber“).
 
 2. Grundlage
 ------------
@@ -23,53 +27,75 @@ aus der 1. Auflage (1988) des Frasch Uurdebök erstellt. Eine
 retrodigitalisierte Ausgabe der 2. Auflage (2002) des Wörterbuchs ist in
 der Sammlung NordDok auf dem Publikationsserver MACAU der
 Universitätsbibliothek Kiel verfügbar: https://doi.org/10.38071/2025-01302-7.
-Die Rechte der Nordfriesischen Wörterbuchstelle bleiben unberührt.
+Die Rechte an den Sprachdaten des Wörterbuchs, insbesondere die der
+Nordfriesischen Wörterbuchstelle, bleiben unberührt.
 
 3. Was erlaubt ist
 ------------------
 
-Die Dateien dürfen kostenlos heruntergeladen, installiert und genutzt werden,
-privat, beruflich und gewerblich. Die Rechtschreibprüfung darf auch genutzt
-werden für Texte, die verkauft, veröffentlicht oder sonst gewerblich verwendet
-werden. An solchen Texten erwirbt der Rechteinhaber der Rechtschreibprüfung
-keine Rechte. Ein Hinweis auf diese Rechtschreibprüfung in diesen Texten ist
-nicht nötig.
+Die Dateien dürfen kostenlos heruntergeladen, installiert und genutzt
+werden, privat, beruflich und gewerblich. Die Rechtschreibprüfung darf
+auch genutzt werden für Texte, die verkauft, veröffentlicht oder sonst
+gewerblich verwendet werden. An solchen Texten erwirbt der Rechteinhaber
+der Rechtschreibprüfung keine Rechte. Ein Hinweis auf diese
+Rechtschreibprüfung in diesen Texten ist nicht nötig.
 
 Die Dateien dürfen außerdem
 
 - auf allen eigenen Geräten installiert werden,
-- in einem Unternehmen, einer Schule, Behörde oder anderen Einrichtung
-  auf deren Geräten installiert und dafür intern bereitgestellt werden,
-  solange nur Mitarbeitende und Angehörige der Einrichtung Zugriff haben,
+- in einem Unternehmen, einer Schule, Hochschule, Behörde oder anderen
+  Einrichtung auf deren Geräten installiert und dafür intern
+  bereitgestellt werden, solange nur Mitarbeitende, Schülerinnen und
+  Schüler sowie Studierende der Einrichtung Zugriff haben. Mitglieder
+  eines Vereins oder Verbands gehören nicht dazu,
 - um eigene Wörter ergänzt werden, zum Beispiel mit „Zum Wörterbuch
-  hinzufügen“ in einem Textprogramm.
+  hinzufügen“ in einem Textprogramm,
+- für die eigene Rechtschreibprüfung in ein anderes Format umgewandelt
+  werden.
 
 4. Was nicht erlaubt ist
 ------------------------
 
 Ohne vorherige Zustimmung des Rechteinhabers und der Nordfriesischen
 Wörterbuchstelle der Christian-Albrechts-Universität zu Kiel in Textform
-(eine E-Mail genügt) dürfen die Dateien weder ganz noch in Teilen,
-weder unverändert noch verändert,
+(eine E-Mail genügt) ist es nicht erlaubt, die Dateien oder wesentliche
+Teile davon, unverändert oder verändert,
 
-- an andere weitergegeben werden, außer innerhalb einer Einrichtung nach
-  Nr. 3,
-- veröffentlicht oder zum Herunterladen angeboten werden,
-- in andere Software, Wörterbücher oder Datensammlungen aufgenommen werden.
+- an andere weiterzugeben, außer innerhalb einer Einrichtung nach Nr. 3,
+- zu veröffentlichen oder zum Herunterladen anzubieten,
+- in andere Software, Wörterbücher oder Datensammlungen aufzunehmen,
+- für einen Online-Dienst für andere zu verwenden, außer innerhalb einer
+  Einrichtung nach Nr. 3,
+- für das Training von KI-Systemen zu verwenden. Text und Data Mining zu
+  diesem Zweck bleibt nach § 44b Abs. 3 UrhG vorbehalten.
 
-Bitte verlinken Sie stattdessen auf
+Unwesentliche Teile, zum Beispiel einzelne Wörter, dürfen verwendet
+werden. Das gilt nicht, wenn dies wiederholt und systematisch geschieht
+und so ein wesentlicher Teil der Dateien zusammenkommt.
+
+Nutzungen, die das Gesetz erlaubt und die sich nicht durch einen Vertrag
+ausschließen lassen, bleiben unberührt.
+
+Bitte verlinken Sie, statt die Dateien weiterzugeben, auf
 https://t-andresen.github.io/frasch-spell-checker/
 
 Anfragen richten Sie bitte an [Projekt-E-Mail-Adresse].
 
-5. Keine Gewähr
+5. Folgen eines Verstoßes
+-------------------------
+
+Wer gegen Nr. 4 verstößt, verliert automatisch das Recht, die Dateien zu
+nutzen. Alle Kopien sind dann zu löschen. Der Rechteinhaber kann das
+Recht in Textform wieder einräumen.
+
+6. Keine Gewähr
 ---------------
 
 Die Dateien werden unentgeltlich und ohne Gewähr überlassen. Es wird
 nicht zugesichert, dass sie fehlerfrei sind oder alle Fehler in einem
 Text finden.
 
-6. Anwendbares Recht
+7. Anwendbares Recht
 --------------------
 
 Es gilt deutsches Recht.
